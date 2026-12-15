@@ -7,7 +7,7 @@ order: 4
 ---
 
 <!-- <div id="profile"></div> -->
-I earned my Ph.D. from [McGill University][mcgill] in 2024, where I was part of the [McGill Graphics Lab (MGL)][mgl]. I got my B.Sc. from the same university in [Honours Mathematics and Computer Science][math-cs] in 2015 and my M.Eng. in ECE in 2018. I speak both French (native) and English.
+I earned my Ph.D. from [McGill University][mcgill] in 2024, where I was part of the [McGill Graphics Lab (MGL)][mgl]. I got my B.Sc. from the same university in [Honours Mathematics and Computer Science][math-cs] in 2015 and my M.Eng. in ECE in 2018. Throughout my graduate studies, I interned at <a href="https://research.adobe.com/">Adobe Research</a> in 2023, <a href="https://about.facebook.com/realitylabs/">Reality Labs (RL) Research</a> in 2021, and <a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a> in 2020/21. I speak both French (native) and English.
 
 Outside of research, I appreciate aesthetics, minimalism, and design of all kinds. I'm a pretty big electronic music head and enjoy house, techno and garage; sometimes [I even record my mixes](https://soundcloud.com/joeylitalien) and [spin some vinyl](https://www.discogs.com/user/milpotent/collection). I was a [soccer referee](https://www.soccerquebec.org/fr/index.html) for more than ten years. Above all, I love problem solving and discovering new algorithms related to rendering, both physics-based and real-time.
 
